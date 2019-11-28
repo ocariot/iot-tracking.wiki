@@ -1,0 +1,104 @@
+### Invalid ID
+
+**Pattern Error**
+
+```json
+{
+  "code": 400,
+  "message": "Parameter {resourcename_id} is not in valid format!",
+  "description": "A 24-byte hex ID similar to this: 507f191e810c19729de860ea is expected."
+}
+```
+
+The ID parameter patterns currently used are:
+- bodyfat_id
+- child_id
+- environment_id
+- institution_id
+- physicalactivity_id
+- sleep_id
+- weight_id
+
+### Invalid JSON format
+
+**Pattern error**
+
+```json
+{
+  "code": 400,
+  "message": "Unable to process request body.",
+  "description": "Please verify that the JSON provided in the request body has a valid format and try again."
+}
+```
+
+### Missing fields
+
+**Pattern error**
+
+```json
+{
+  "code": 400,
+  "message": "Required fields were not provided...",
+  "description": "{comma separated fields} are required!"
+}
+```
+
+### Empty string
+
+**Pattern error**
+
+```json
+{
+  "code": 400,
+  "message": "One or more request fields are invalid...",
+  "description": "{field name} must have at least one character!"
+}
+```
+
+### Invalid string
+
+**Pattern error**
+
+```json
+{
+  "code": 400,
+  "message": "One or more request fields are invalid...",
+  "description": "{field name} must be a string!"
+}
+```
+
+### Invalid date
+
+**Pattern error**
+
+```json
+{
+  "code": 400,
+  "message": "Datetime: {datetime}, is not in valid ISO 8601 format.",
+  "description": "Date must be in the format: yyyy-MM-dd'T'HH:mm:ssZ"
+}    
+```
+
+### Negative number
+
+**Pattern error**
+
+```json
+{
+  "code": 400,
+  "message": "One or more request fields are invalid...",
+  "description": "{field name} can't be negative!"
+}
+```
+
+### Invalid number
+
+**Pattern error**
+
+```json
+{
+  "code": 400,
+  "message": "One or more request fields are invalid...",
+  "description": "{field name} must be a valid number!"
+}
+```
