@@ -74,11 +74,11 @@ child_id: string (A 24-byte hex ID)
     ```
 
 - `400` Validation errors
-    - [Invalid JSON format](https://github.com/JeffMedeiros/iot-tracking/wiki/Validation-errors#invalid-json-format)
+    - [Invalid JSON format](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-json-format)
     
-    - [Invalid child id](https://github.com/JeffMedeiros/iot-tracking/wiki/Validation-errors#invalid-id)
+    - [Invalid child id](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-id)
         
-    - [Missing fields](https://github.com/JeffMedeiros/iot-tracking/wiki/Validation-errors#missing-fields)
+    - [Missing fields](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#missing-fields)
         - Example
             ```json
             {
@@ -88,9 +88,9 @@ child_id: string (A 24-byte hex ID)
             }
             ```
             
-    - [Invalid timestamp](https://github.com/JeffMedeiros/iot-tracking/wiki/Validation-errors#invalid-date)
+    - [Invalid timestamp](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-date)
 
-    - [Empty string](https://github.com/JeffMedeiros/iot-tracking/wiki/Validation-errors#empty-string)
+    - [Empty string](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#empty-string)
         - Example
             ```json
             {
@@ -100,7 +100,7 @@ child_id: string (A 24-byte hex ID)
             }
             ```
 
-    - [Invalid string](https://github.com/JeffMedeiros/iot-tracking/wiki/Validation-errors#invalid-string)
+    - [Invalid string](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-string)
         - Example
             ```json
             {
@@ -110,7 +110,7 @@ child_id: string (A 24-byte hex ID)
             }
             ```
         
-    - [Negative number](https://github.com/JeffMedeiros/iot-tracking/wiki/Validation-errors#negative-number)
+    - [Negative number](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#negative-number)
         - Example
             ```json
             {
@@ -120,7 +120,7 @@ child_id: string (A 24-byte hex ID)
             }
             ``` 
 
-    - [Invalid number](https://github.com/JeffMedeiros/iot-tracking/wiki/Validation-errors#invalid-number)
+    - [Invalid number](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-number)
         - Example
             ```json
             {
@@ -130,6 +130,6 @@ child_id: string (A 24-byte hex ID)
             }
             ```             
     
-- `409` [Conflict Error](https://github.com/JeffMedeiros/iot-tracking/wiki/Conflict-Error)
+- `409` [Conflict Error](https://github.com/ocariot/iot-tracking/wiki/Conflict-Error)
     
-- `500` [Internal Server Error](https://github.com/JeffMedeiros/iot-tracking/wiki/Internal-Server-Error)
+- `500` [Internal Server Error](https://github.com/ocariot/iot-tracking/wiki/Internal-Server-Error)

@@ -96,11 +96,11 @@ resource: string (steps, calories, active_minutes, lightly_active_minutes or sed
     ```
 
 - `400` Validation errors
-    - [Invalid JSON format](https://github.com/JeffMedeiros/iot-tracking/wiki/Validation-errors#invalid-json-format)
+    - [Invalid JSON format](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-json-format)
     
-    - [Invalid child id](https://github.com/JeffMedeiros/iot-tracking/wiki/Validation-errors#invalid-id)
+    - [Invalid child id](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-id)
         
-    - [Missing fields](https://github.com/JeffMedeiros/iot-tracking/wiki/Validation-errors#missing-fields)
+    - [Missing fields](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#missing-fields)
         - Example
             ```json
             {
@@ -130,7 +130,7 @@ resource: string (steps, calories, active_minutes, lightly_active_minutes or sed
             }
             ```                
         
-    - [Negative number](https://github.com/JeffMedeiros/iot-tracking/wiki/Validation-errors#negative-number)
+    - [Negative number](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#negative-number)
         - Example
             ```json
             {
@@ -140,7 +140,7 @@ resource: string (steps, calories, active_minutes, lightly_active_minutes or sed
             }
             ``` 
 
-    - [Invalid number](https://github.com/JeffMedeiros/iot-tracking/wiki/Validation-errors#invalid-number)
+    - [Invalid number](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-number)
         - Example
             ```json
             {
@@ -150,4 +150,4 @@ resource: string (steps, calories, active_minutes, lightly_active_minutes or sed
             }
             ```               
     
-- `500` [Internal Server Error](https://github.com/JeffMedeiros/iot-tracking/wiki/Internal-Server-Error)
+- `500` [Internal Server Error](https://github.com/ocariot/iot-tracking/wiki/Internal-Server-Error)

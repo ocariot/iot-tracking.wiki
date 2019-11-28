@@ -32,9 +32,9 @@ weight_id: string (A 24-byte hex ID)
     ```
     
 - `400` Validation errors
-    - [Invalid child id](https://github.com/JeffMedeiros/iot-tracking/wiki/Validation-errors#invalid-id)
-    - [Invalid weight id](https://github.com/JeffMedeiros/iot-tracking/wiki/Validation-errors#invalid-id)
+    - [Invalid child id](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-id)
+    - [Invalid weight id](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-id)
 
-- `404` [Not Found Error](https://github.com/JeffMedeiros/iot-tracking/wiki/Not-Found-Error)
+- `404` [Not Found Error](https://github.com/ocariot/iot-tracking/wiki/Not-Found-Error)
     
-- `500` [Internal Server Error](https://github.com/JeffMedeiros/iot-tracking/wiki/Internal-Server-Error)
+- `500` [Internal Server Error](https://github.com/ocariot/iot-tracking/wiki/Internal-Server-Error)

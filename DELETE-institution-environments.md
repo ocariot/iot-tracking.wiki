@@ -21,6 +21,6 @@ institution_id: string (A 24-byte hex ID)
 - `204` Operation performed successfully. There is no data to be returned.
     
 - `400` Validation errors
-    - [Invalid institution id](https://github.com/JeffMedeiros/iot-tracking/wiki/Validation-errors#invalid-id)
+    - [Invalid institution id](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-id)
     
-- `500` [Internal Server Error](https://github.com/JeffMedeiros/iot-tracking/wiki/Internal-Server-Error)
+- `500` [Internal Server Error](https://github.com/ocariot/iot-tracking/wiki/Internal-Server-Error)

@@ -70,6 +70,6 @@ sort: array[string] Contains the names of the attributes, separated by commas, t
     ```
 
 - `400` Validation errors 
-    - [Invalid institution_id](https://github.com/JeffMedeiros/iot-tracking/wiki/Validation-errors#invalid-id)
+    - [Invalid institution_id](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-id)
     
-- `500` [Internal Server Error](https://github.com/JeffMedeiros/iot-tracking/wiki/Internal-Server-Error)
+- `500` [Internal Server Error](https://github.com/ocariot/iot-tracking/wiki/Internal-Server-Error)

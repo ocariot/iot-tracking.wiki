@@ -53,7 +53,7 @@ date_end: string The end date of range.
     ]
     ```
 - `400` Validation errors 
-    - [Invalid child id](https://github.com/JeffMedeiros/iot-tracking/wiki/Validation-errors#invalid-id)
+    - [Invalid child id](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-id)
 
     - Invalid type
         - Example
@@ -85,4 +85,4 @@ date_end: string The end date of range.
             }
             ```                 
     
-- `500` [Internal Server Error](https://github.com/JeffMedeiros/iot-tracking/wiki/Internal-Server-Error)
+- `500` [Internal Server Error](https://github.com/ocariot/iot-tracking/wiki/Internal-Server-Error)
