@@ -13,10 +13,8 @@ Specified resource does not exist. Usually when the URI is incorrect or the reso
 ```
 
 The resource names currently used are:
-- Application
-- Child
-- Children Group
-- Educator
-- Family
-- Health Professional
-- Institution
+- Body Fat
+- Environment
+- Physical Activity
+- Sleep
+- Weight
