@@ -10,3 +10,10 @@ There was an attempt to perform an opertaion on a resource with information alre
   "message": "{resource name} is already registered..."
 }
 ```
+
+The resource names currently used are:
+- Body Fat
+- Environment
+- Physical Activity
+- Sleep
+- Weight
