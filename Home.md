@@ -6,7 +6,7 @@ This is the service responsible for storing data related to physical activities,
 
 This documentation describes all possible responses for all routes available on this service, with different response types and errors separated by feature.
 
-The [Physical Activity feature's POST route](https://github.com/ocariot/iot-tracking/wiki/POST-child-physical-activity) is a good start in exploring this document.
+The [Physical Activity POST](https://github.com/ocariot/iot-tracking/wiki/POST-child-physical-activity) route is a good start in exploring this document.
 
 ### Query string support
 
