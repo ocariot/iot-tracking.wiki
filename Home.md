@@ -12,4 +12,4 @@ The [Physical Activity POST](https://github.com/ocariot/iot-tracking/wiki/POST-c
 
 GET ALL routes support the use of query strings, and use this [middleware](https://github.com/nutes-uepb/query-strings-parser/wiki) to transform them into a format recognized by MongoDB (database used in this microservice), MySQL, and other databases.
 
-For more details go to the [Query Strings](https://github.com/ocariot/account/wiki/Query-strings) section.
+For more details go to the [Query Strings](https://github.com/ocariot/iot-tracking/wiki/Query-strings) section.
