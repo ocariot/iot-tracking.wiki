@@ -2,16 +2,16 @@
 
 Deletes a weight measurement data associated with a Child.
 
+### URL
+
+> DELETE https://localhost:4001/v1/children/{child_id}/weights/{weight_id}
+
 ### Parameters
 
 ```
 child_id: string (A 24-byte hex ID)
 weight_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> DELETE https://localhost:4001/v1/children/{child_id}/weights/{weight_id}
 
 ### Curl example
 

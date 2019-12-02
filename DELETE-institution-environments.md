@@ -2,15 +2,15 @@
 
 Deletes all environment measurement data associated with an Institution.
 
+### URL
+
+> DELETE https://localhost:4001/v1/institutions/{institution_id}/environments
+
 ### Parameters
 
 ```
 institution_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> DELETE https://localhost:4001/v1/institutions/{institution_id}/environments
 
 ### Curl example
 

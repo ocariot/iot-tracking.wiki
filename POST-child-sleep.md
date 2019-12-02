@@ -2,15 +2,15 @@
 
 Register a new sleep and associate it to a Child.
     
+### URL
+
+> POST https://localhost:4001/v1/children/{child_id}/sleep
+
 ### Parameters
 
 ```
 child_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> POST https://localhost:4001/v1/children/{child_id}/sleep
 
 ### Request body
 

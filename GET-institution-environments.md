@@ -1,22 +1,16 @@
 ### Description
 
-Retrieves a list with all records of environment measurements associated with an Institution. The query supports Paging and Sorting. 
+Retrieves a list with all records of environment measurements associated with an Institution. 
+
+### URL
+
+> GET https://localhost:4001/v1/institutions/{institution_id}/environments
 
 ### Parameters
 
 ```
 institution_id: string (A 24-byte hex ID)
-
-page: integer The page number.
-
-limit: integer The number of items to return.
-
-sort: array[string] Contains the names of the attributes, separated by commas, that will be used to sort the result of the query. For ascending sort, use the '+' character before the attribute name. For descending sort, use the '-' character before the attribute name. By default, the order is ascending, so the '+' symbol is optional, just enter the attribute.
 ```
-
-### URL
-
-> GET https://localhost:4001/v1/institutions/{institution_id}/environments
 
 ### Curl example
 
@@ -73,3 +67,29 @@ sort: array[string] Contains the names of the attributes, separated by commas, t
     - [Invalid institution_id](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-id)
     
 - `500` [Internal Server Error](https://github.com/ocariot/iot-tracking/wiki/Internal-Server-Error)
+
+### Query Strings (Optional)
+
+Query strings are used as follows: there must be a question mark following the URL and providing the parameters for the desired operations. There are four possible operations: filtering, paging, limiting, and sorting.
+
+* Filtering
+
+   > https://localhost:4001/v1/institutions/5a62be07de34500146d9c624/environments?timestamp=gte:2019-11-20T00:00:00.000Z&timestamp=lt:2019-11-20T23:59:59.999Z
+
+* Pagination
+
+   > https://localhost:4001/v1/institutions/5a62be07de34500146d9c624/environments?page=1
+
+* Limitation
+
+   > https://localhost:4001/v1/institutions/5a62be07de34500146d9c624/environments?limit=10
+
+* Sorting
+
+   > https://localhost:4001/v1/institutions/5a62be07de34500146d9c624/environments?sort=timestamp
+
+All parameters can also be used together concatenated by the `&` character as follows:
+
+> https://localhost:4001/v1/institutions/5a62be07de34500146d9c624/environments?timestamp=gte:2019-11-20T00:00:00.000Z&timestamp=lt:2019-11-20T23:59:59.999Z&sort=timestamp&page=1&limit=10
+
+For more details about using Query Strings click [here](https://github.com/ocariot/iot-tracking/wiki/Query-strings).

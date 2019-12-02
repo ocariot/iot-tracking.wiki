@@ -2,16 +2,16 @@
 
 Register a collection of resource logs associated with a Child.
     
+### URL
+
+> POST https://localhost:4001/v1/children/{child_id}/logs/{resource}
+
 ### Parameters
 
 ```
 child_id: string (A 24-byte hex ID)
 resource: string (steps, calories, active_minutes, lightly_active_minutes or sedentary_minutes)
 ```
-
-### URL
-
-> POST https://localhost:4001/v1/children/{child_id}/logs/{resource}
 
 ### Request body
 

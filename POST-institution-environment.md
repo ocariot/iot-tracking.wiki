@@ -2,15 +2,15 @@
 
 Register a new environment measurement and associate it to an Institution.
 
+### URL
+
+> POST https://localhost:4001/v1/institutions/{institution_id}/environments
+
 ### Parameters
 
 ```
 institution_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> POST https://localhost:4001/v1/institutions/{institution_id}/environments
 
 ### Request body
 

@@ -1,26 +1,20 @@
 ### Description
 
-Retrieves a list with all physical activities associated with a Child. The query supports Paging and Sorting.
-
-### Parameters
-
-```
-child_id: string (A 24-byte hex ID)
-
-page: integer The page number.
-
-limit: integer The number of items to return.
-
-sort: array[string] Contains the names of the attributes, separated by commas, that will be used to sort the result of the query. For ascending sort, use the '+' character before the attribute name. For descending sort, use the '-' character before the attribute name. By default, the order is ascending, so the '+' symbol is optional, just enter the attribute.
-```
+Retrieves a list with all physical activities associated with a Child.
 
 ### URL
 
 > GET https://localhost:4001/v1/children/{child_id}/physicalactivities
 
+### Parameters
+
+```
+child_id: string (A 24-byte hex ID)
+```
+
 ### Curl example
 
-> curl -X GET "https://localhost:4001/v1/children/5a62be07d6f33400146c9b61/physicalactivities?page=1&limit=20" -H "accept: application/json"
+> curl -X GET "https://localhost:4001/v1/children/5a62be07d6f33400146c9b61/physicalactivities" -H "accept: application/json"
 
 ### Response body
 
@@ -85,3 +79,29 @@ sort: array[string] Contains the names of the attributes, separated by commas, t
     - [Invalid child id](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-id)
 
 - `500` [Internal Server Error](https://github.com/ocariot/iot-tracking/wiki/Internal-Server-Error)
+
+### Query Strings (Optional)
+
+Query strings are used as follows: there must be a question mark following the URL and providing the parameters for the desired operations. There are four possible operations: filtering, paging, limiting, and sorting.
+
+* Filtering
+
+   > https://localhost:4001/v1/children/5a62be07d6f33400146c9b61/physicalactivities?name=*walk*
+
+* Pagination
+
+   > https://localhost:4001/v1/children/5a62be07d6f33400146c9b61/physicalactivities?page=1
+
+* Limitation
+
+   > https://localhost:4001/v1/children/5a62be07d6f33400146c9b61/physicalactivities?limit=20
+
+* Sorting
+
+   > https://localhost:4001/v1/children/5a62be07d6f33400146c9b61/physicalactivities?sort=name
+
+All parameters can also be used together concatenated by the `&` character as follows:
+
+> https://localhost:4001/v1/children/5a62be07d6f33400146c9b61/physicalactivities?name=*walk*&sort=name&page=1&limit=20
+
+For more details about using Query Strings click [here](https://github.com/ocariot/iot-tracking/wiki/Query-strings).

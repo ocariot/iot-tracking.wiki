@@ -2,16 +2,16 @@
 
 Retrieves a physical activity data associated with a Child.
 
+### URL
+
+> GET https://localhost:4001/v1/children/{child_id}/physicalactivities/{physicalactivity_id}
+
 ### Parameters
 
 ```
 child_id: string (A 24-byte hex ID)
 physicalactivity_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> GET https://localhost:4001/v1/children/{child_id}/physicalactivities/{physicalactivity_id}
 
 ### Curl example
 

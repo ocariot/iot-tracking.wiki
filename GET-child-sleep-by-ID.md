@@ -2,16 +2,16 @@
 
 Retrieves a sleep data associated with a Child.
 
+### URL
+
+> GET https://localhost:4001/v1/children/{child_id}/sleep/{sleep_id}
+
 ### Parameters
 
 ```
 child_id: string (A 24-byte hex ID)
 sleep_id: string (A 24-byte hex ID)
 ```
-
-### URL
-
-> GET https://localhost:4001/v1/children/{child_id}/sleep/{sleep_id}
 
 ### Curl example
 
