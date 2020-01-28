@@ -88,7 +88,7 @@ child_id: string (A 24-byte hex ID)
             }
             ```
             
-    - [Invalid timestamp](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-date)
+    - [Invalid timestamp](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-datetime)
 
     - [Empty string](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#empty-string)
         - Example
@@ -109,16 +109,6 @@ child_id: string (A 24-byte hex ID)
               "description": "unit must be a string!"
             }
             ```
-        
-    - [Negative number](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#negative-number)
-        - Example
-            ```json
-            {
-              "code": 400,
-              "message": "One or more request fields are invalid...",
-              "description": "value can't be negative!"
-            }
-            ``` 
 
     - [Invalid number](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-number)
         - Example
@@ -126,7 +116,7 @@ child_id: string (A 24-byte hex ID)
             {
               "code": 400,
               "message": "One or more request fields are invalid...",
-              "description": "value must be a valid number!"
+              "description": "must be a number equal to or greater than zero."
             }
             ```             
     
