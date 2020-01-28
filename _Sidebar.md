@@ -52,8 +52,11 @@
 * [Missing fields](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#missing-fields)
 * [Empty string](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#empty-string)
 * [Invalid string](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-string)
+* [Invalid datetime](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-datetime)
 * [Invalid date](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-date)
-* [Negative number](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#negative-number)
+* [Invalid date day](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-date-day)
+* [Invalid date year](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-date-year)
+* [Invalid date range](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-date-range)
 * [Invalid number](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-number)
 
 #### [404 Not Found Error](https://github.com/ocariot/iot-tracking/wiki/Not-Found-Error)
