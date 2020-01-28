@@ -213,7 +213,7 @@ institution_id: string (A 24-byte hex ID)
             }
             ```
             
-    - [Invalid timestamp](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-date)
+    - [Invalid timestamp](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-datetime)
 
     - Empty measurements array
         - Example
@@ -259,7 +259,7 @@ institution_id: string (A 24-byte hex ID)
             {
               "code": 400,
               "message": "One or more request fields are invalid...",
-              "description": "measurements.value must be a valid number!"
+              "description": "measurements.value must be a valid number."
             }
             ```
             
