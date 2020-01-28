@@ -82,16 +82,6 @@ date_end: string The end date of range.
     ```
 - `400` Validation errors 
     - [Invalid child id](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-id)
-
-    - Invalid date
-        - Example
-            ```json
-            {
-              "code": 400,
-              "message": "Date parameter: {datetime}, is not in valid ISO 8601 format.",
-              "description": "Date must be in the format: yyyy-MM-dd"
-            }
-            ```
             
     - [Invalid date](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-date)                
 
