@@ -79,7 +79,7 @@ The ID parameter patterns currently used are:
 }    
 ```
 
-### Invalid date format
+### Invalid date
 
 **Pattern error**
 ```json
