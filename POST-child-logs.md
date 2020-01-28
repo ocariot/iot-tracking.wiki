@@ -125,20 +125,10 @@ resource: string (steps, calories, active_minutes, lightly_active_minutes or sed
             ```json
             {
               "code": 400,
-              "message": "Date parameter: {datetime}, is not in valid ISO 8601 format.",
+              "message": "Date: {date}, is not in valid ISO 8601 format.",
               "description": "Date must be in the format: yyyy-MM-dd"
             }
             ```                
-        
-    - [Negative number](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#negative-number)
-        - Example
-            ```json
-            {
-              "code": 400,
-              "message": "One or more request fields are invalid...",
-              "description": "value can't be negative!"
-            }
-            ``` 
 
     - [Invalid number](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-number)
         - Example
@@ -146,7 +136,7 @@ resource: string (steps, calories, active_minutes, lightly_active_minutes or sed
             {
               "code": 400,
               "message": "One or more request fields are invalid...",
-              "description": "value must be a valid number!"
+              "description": "value must be a number equal to or greater than zero."
             }
             ```               
     
