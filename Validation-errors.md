@@ -110,6 +110,26 @@ The ID parameter patterns currently used are:
 }
 ```
 
+### Invalid date range
+
+**Pattern error (date_end older than date_start)**
+```json
+{
+  "code": 400,
+  "message": "The interval between dates {date_start} and {date_end} is invalid!",
+  "description": "The date_end parameter can not contain an older date than that the date_start parameter!"
+}
+```
+
+**Pattern error (interval greater than one year)**
+```json
+{
+  "code": 400,
+  "message": "The interval between dates {date_start} and {date_end} is invalid!",
+  "description": "The period between the received dates can not exceed one year!"
+}
+```
+
 ### Invalid number
 
 **Pattern error (float)**
