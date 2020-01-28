@@ -67,7 +67,7 @@ The ID parameter patterns currently used are:
 }
 ```
 
-### Invalid date
+### Invalid datetime
 
 **Pattern error**
 
@@ -75,30 +75,38 @@ The ID parameter patterns currently used are:
 {
   "code": 400,
   "message": "Datetime: {datetime}, is not in valid ISO 8601 format.",
-  "description": "Date must be in the format: yyyy-MM-dd'T'HH:mm:ssZ"
+  "description": "Datetime must be in the format: yyyy-MM-ddTHH:mm:ssZ"
 }    
-```
-
-### Negative number
-
-**Pattern error**
-
-```json
-{
-  "code": 400,
-  "message": "One or more request fields are invalid...",
-  "description": "{field name} can't be negative!"
-}
 ```
 
 ### Invalid number
 
-**Pattern error**
+**Pattern error (float)**
 
 ```json
 {
   "code": 400,
   "message": "One or more request fields are invalid...",
-  "description": "{field name} must be a valid number!"
+  "description": "{field name} must be a number equal to or greater than zero."
+}
+```
+
+**Pattern error (integer)**
+
+```json
+{
+  "code": 400,
+  "message": "One or more request fields are invalid...",
+  "description": "{field name} must be an integer equal to or greater than zero."
+}
+```
+
+**Pattern error (integer greater than zero)**
+
+```json
+{
+  "code": 400,
+  "message": "One or more request fields are invalid...",
+  "description": "{field name} must be an integer greater than zero."
 }
 ```
