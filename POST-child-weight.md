@@ -116,7 +116,7 @@ child_id: string (A 24-byte hex ID)
             {
               "code": 400,
               "message": "One or more request fields are invalid...",
-              "description": "must be a number equal to or greater than zero."
+              "description": "value must be a number equal to or greater than zero."
             }
             ```             
     
