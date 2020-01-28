@@ -374,7 +374,7 @@ child_id: string (A 24-byte hex ID)
             {
               "code": 400,
               "message": "One or more request fields are invalid...",
-              "description": "duration an integer equal to or greater than zero."
+              "description": "duration must be an integer equal to or greater than zero."
             }
             ```
         - Naming pattern of attributes that have other objects as its type
