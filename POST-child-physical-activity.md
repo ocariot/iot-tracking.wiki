@@ -307,7 +307,7 @@ child_id: string (A 24-byte hex ID)
             ```
         
     - [Invalid number](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-number)
-        - Example
+        - Examples
             ```json
             {
               "code": 400,
@@ -319,7 +319,7 @@ child_id: string (A 24-byte hex ID)
             {
               "code": 400,
               "message": "One or more request fields are invalid...",
-              "description": "duration must be an integer equal to or greater than zero."
+              "description": "steps must be an integer equal to or greater than zero."
             }
             ```
             ```json
