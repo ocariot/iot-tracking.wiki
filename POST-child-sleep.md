@@ -346,7 +346,7 @@ child_id: string (A 24-byte hex ID)
             }
             ```
             
-    - [Invalid date](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-date)
+    - [Invalid datetime](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-datetime)
     
     - end_time older than start_time
         - Pattern
@@ -367,16 +367,6 @@ child_id: string (A 24-byte hex ID)
               "description": "duration value does not match values passed in start_time and end_time parameters!"
             }
             ```
-
-    - [Negative number](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#negative-number)
-        - Example
-            ```json
-            {
-              "code": 400,
-              "message": "One or more request fields are invalid...",
-              "description": "duration can't be negative!"
-            }
-            ```
         
     - [Invalid number](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-number)
         - Example
@@ -384,7 +374,7 @@ child_id: string (A 24-byte hex ID)
             {
               "code": 400,
               "message": "One or more request fields are invalid...",
-              "description": "duration must be a valid number!"
+              "description": "duration an integer equal to or greater than zero."
             }
             ```
         - Naming pattern of attributes that have other objects as its type
