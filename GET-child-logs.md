@@ -93,14 +93,12 @@ date_end: string The end date of range.
             }
             ```
             
-    - Invalid date range
-        - Example
-            ```json
-            {
-              "code": 400,
-              "message": "Date range is invalid...",
-              "description": "The date_end parameter can not contain an older date than that the date_start parameter!" || "The period between the received dates can not exceed one year!"
-            }
-            ```                 
+    - [Invalid date](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-date)                
+
+    - [Invalid date day](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-date-day)
+              
+    - [Invalid date year](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-date-year)
+
+    - [Invalid date range](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-date-range)               
     
 - `500` [Internal Server Error](https://github.com/ocariot/iot-tracking/wiki/Internal-Server-Error)
