@@ -79,6 +79,37 @@ The ID parameter patterns currently used are:
 }    
 ```
 
+### Invalid date format
+
+**Pattern error**
+```json
+{
+  "code": 400,
+  "message": "Date: {date}, is not in valid ISO 8601 format.",
+  "description": "Date must be in the format: yyyy-MM-dd"
+}
+```
+
+### Invalid date day
+
+**Pattern error**
+```json
+{
+  "code": 400,
+  "message": "Date: {date}, is not in valid ISO 8601 format."
+}            
+```
+              
+### Invalid date year
+
+**Pattern error**
+```json
+{
+  "code": 400,
+  "message": "Date {date} has year not allowed. The year must be greater than 1678 and less than 2261."
+}
+```
+
 ### Invalid number
 
 **Pattern error (float)**
