@@ -64,25 +64,13 @@ date_end: string The end date of range.
               "description": "The names of the allowed types are: steps, calories, active_minutes, lightly_active_minutes, sedentary_minutes."
             }
             ```
-
-    - Invalid date
-        - Example
-            ```json
-            {
-              "code": 400,
-              "message": "Date parameter: {datetime}, is not in valid ISO 8601 format.",
-              "description": "Date must be in the format: yyyy-MM-dd"
-            }
-            ```
             
-    - Invalid date range
-        - Example
-            ```json
-            {
-              "code": 400,
-              "message": "Date range is invalid...",
-              "description": "The date_end parameter can not contain an older date than that the date_start parameter!" || "The period between the received dates can not exceed one year!"
-            }
-            ```                 
+    - [Invalid date](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-date)                
+
+    - [Invalid date day](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-date-day)
+              
+    - [Invalid date year](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-date-year)
+
+    - [Invalid date range](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-date-range)               
     
 - `500` [Internal Server Error](https://github.com/ocariot/iot-tracking/wiki/Internal-Server-Error)
