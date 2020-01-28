@@ -264,7 +264,7 @@ child_id: string (A 24-byte hex ID)
             }
             ```
             
-    - [Invalid date](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-date)
+    - [Invalid datetime](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-datetime)
     
     - end_time older than start_time
         - Pattern
@@ -306,13 +306,27 @@ child_id: string (A 24-byte hex ID)
             }
             ```
         
-    - [Negative number](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#negative-number)
+    - [Invalid number](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-number)
         - Example
             ```json
             {
               "code": 400,
               "message": "One or more request fields are invalid...",
-              "description": "calories can't be negative!"
+              "description": "calories must be a number equal to or greater than zero."
+            }
+            ```
+            ```json
+            {
+              "code": 400,
+              "message": "One or more request fields are invalid...",
+              "description": "duration must be an integer equal to or greater than zero."
+            }
+            ```
+            ```json
+            {
+              "code": 400,
+              "message": "One or more request fields are invalid...",
+              "description": "heart_rate.average must be an integer greater than zero."
             }
             ```
         - Naming pattern of attributes that have other objects as its type
@@ -321,16 +335,6 @@ child_id: string (A 24-byte hex ID)
             heart_rate.average
             heart_rate.out_of_range_zone.duration
             ```                
-
-    - [Invalid number](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-number)
-        - Example
-            ```json
-            {
-              "code": 400,
-              "message": "One or more request fields are invalid...",
-              "description": "duration must be a valid number!"
-            }
-            ```
 
     - Some invalid type in level
         - Pattern
