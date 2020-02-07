@@ -85,6 +85,15 @@ child_id: string (A 24-byte hex ID)
             
     - [Invalid timestamp](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-datetime)
 
+    - Invalid date
+        - Pattern
+            ```json
+            {
+              "code": 400,
+              "message": "Datetime: {datetime}, is not in valid ISO 8601 format."
+            }
+            ```
+
     - [Invalid number](https://github.com/ocariot/iot-tracking/wiki/Validation-errors#invalid-number)
         - Example
             ```json
